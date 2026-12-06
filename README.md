@@ -1,114 +1,211 @@
-# ADOLFHEIM -> A Dance Of Fire And Ice Android Port
+<div align="center">
 
-Unofficial, fan-made Android port of **A Dance of Fire and Ice** (7th Beat Games), with custom levels and online
-rooms on the phone.
+# 🔥❄️ ADOLFHEIM
 
-> Not affiliated with, or endorsed by, 7th Beat Games. "A Dance of Fire and Ice" belongs to 7th Beat Games.
+### A Dance of Fire and Ice — Android Port
 
-Support the developers: buy the game on [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds)
-or [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+**Custom levels · Workshop · Mods · Online rooms — all on your phone**
 
-## What the port adds
+[![Download](https://img.shields.io/badge/⬇_DOWNLOAD-APK_0.4.0-ff5a36?style=for-the-badge)](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
+[![Version](https://img.shields.io/badge/version-0.4.0-3b82f6?style=for-the-badge)](releases/notes-0.4.0.md)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#-requirements)
+[![ARM64](https://img.shields.io/badge/arm64--v8a-only-a855f7?style=for-the-badge)](#-requirements)
 
-- **Custom levels on the phone:** local level folder, level import with the native file picker (`.zip` / `.adofai`),
-  and a level browser for ADOFAI.gg and TUF that downloads and installs on the device
-- **Touch:** tap to play, drag to scroll the level list, short tap to enter a level, on-screen pause button
-- **Online rooms** (up to 8 players, public or private): race ghosts, spectator mode, chat, host modifiers
-  (Immortal, Speed 0.5x–2x), level queue
-- **Online portal** in the main menu
-- Screens in English, Portuguese and Korean
-- Larger, touch-friendly level selector.
-## Versions
+🇬🇧 **English** · [🇧🇷 Português](#-português)
+
+<img src="docs/img/launcher-tour.gif" alt="Launcher tour: Home, Workshop and Mods" width="300">
+
+</div>
+
+> Unofficial, fan-made port. Not affiliated with, or endorsed by, 7th Beat Games. *A Dance of Fire and Ice* belongs to 7th Beat Games.
+> 💙 **Support the developers:** buy the game on [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) or [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+
+---
+
+## ✨ What's new in 0.4.0
+
+The biggest update so far: the launcher now has a **Workshop** and **Mods**, and the **Community** is open to everyone.
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="docs/img/inicio.png" alt="Home"><br><b>🏠 Home</b></td>
+<td align="center" width="25%"><img src="docs/img/oficina.png" alt="Workshop"><br><b>🛠️ Workshop</b></td>
+<td align="center" width="25%"><img src="docs/img/oficina-lista.png" alt="Workshop level list"><br><b>📥 Download levels</b></td>
+<td align="center" width="25%"><img src="docs/img/mods.png" alt="Mods"><br><b>🧩 Mods</b></td>
+</tr>
+</table>
+
+| | Feature | What it does |
+|---|---|---|
+| 🛠️ | **Workshop** | Browse levels from **ADOFAI.gg** and **TUF** by source and category, search, download and install in one tap. Import your own `.zip` levels too. |
+| 🧩 | **Mods** | Turn on **Clean View** (hides names, judgments and orbit) and **Counter**, or install script mods written in **Lua**. |
+| 🛒 | **Public mod store** | Install and update community mods inside the Mods tab. |
+| 🌐 | **Community** | Open to read: game rooms, forums and chat. |
+| 📦 | **Levels with missing info** | Levels without artist, author, song or portal image now install and play. |
+| 🐞 | **Fix** | The game title on the main menu is shown correctly again. |
+
+Full notes: [**release 0.4.0**](releases/notes-0.4.0.md) · [Changelog](CHANGELOG.md)
+
+---
+
+## 🎮 What the port gives you
+
+- 📱 **Touch controls:** tap to play, drag to scroll, short tap to enter a level, on-screen pause button
+- 🗂️ **Custom levels:** local folder, import with the native file picker (`.zip` / `.adofai`), plus the **Workshop**
+- 🌍 **Online rooms** (up to 8 players, public or private): ghosts, spectator mode, chat, host modifiers (Immortal, Speed 0.5x–2x) and level queue
+- 🚪 **Online portal** in the main menu
+- 🧩 **Mods** with a Lua script API
+- 🌐 Screens in **English, Portuguese and Korean**
+
+---
+
+## ⬇️ Download
+
+<div align="center">
+
+### [**📲 Download Adolfheim.apk (latest)**](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
+
+</div>
+
+The link always points to the newest release, so scripts and download managers can use it as it is.
+
+1. 📲 **Install the APK and open it** (updating? install over the old one, your data is kept)
+2. 🎮 **Open the game and enjoy** — no `.obb` needed
+
+> Since 0.3.2 the APK is the only file. Versions 0.3.1 and older need the `.obb` attached to their own releases, in `Android/obb/com.adofaiport.personal/`.
+
+## 📋 Requirements
+
+| | |
+|---|---|
+| 🤖 **Android** | 8.0 or newer (API 26+) |
+| 🧠 **CPU** | 64-bit ARM (arm64-v8a) |
+| 🎨 **Graphics** | Vulkan or OpenGL ES 3 |
+| 💾 **Storage** | About 650 MB for the app (about 1.3 GB free while installing), plus your levels |
+| 🌐 **Internet** | Only for the Workshop, the mod store, the Community and online rooms |
+
+## 🧩 Make your own mod
+
+A mod is a small `.zip` with `mod.json`, `main.lua` and an optional `icon.png`. Read the guide: [**docs/MODS.md**](docs/MODS.md) · example: [`docs/examples/contador.zip`](docs/examples/contador.zip).
+
+```lua
+-- main.lua: shows a hit counter while you play
+local hits = 0
+function onLevelStart() hits = 0 end
+function onLevelEnd() port.removeText("hits") end
+function onHit(judgement)
+  hits = hits + 1
+  port.text("hits", "Hits: " .. hits, 0.5, 0.93, 36, "#E9B949")
+end
+```
+
+## 🕑 Versions
 
 | Version | Date | Highlights |
 |---|---|---|
-| [0.3.4](releases/notes-0.3.4.md) | 2026-11-27 | 188 MB smaller, redesigned online screen, what's-new and update notices, blend-effect fix (black backgrounds), hide level names and hit judgments |
+| 🆕 [**0.4.0**](releases/notes-0.4.0.md) | 2026-12 | **Workshop** (ADOFAI.gg + TUF + `.zip`), **Mods** and public mod store, open Community, levels with missing info install |
+| [0.3.4](releases/notes-0.3.4.md) | 2026-11-27 | 188 MB smaller, redesigned online screen, what's-new and update notices, blend-effect fix, hide level names and hit judgments |
 | [0.3.3](releases/notes-0.3.3.md) | 2026-11-21 | Online rooms updated to mod 0.2.10: up to 8 players, ghost options, level leader and suggestions, play again |
 | [0.3.2](releases/notes-0.3.2.md) | 2026-11-11 | Single APK (no OBB), Neo Cosmos DLC content removed, notice for levels that use DLC features |
 | [0.3.1](releases/notes-0.3.1.md) | 2026-11-11 | Room password, ban and report, chat anti-spam and filter, level list and touch fixes |
 | [0.3.0](releases/notes-0.3.0.md) | 2026-11-10 | Level queue, new level picker with artwork, options screen, text flicker fix |
 
-## Download (always the latest version)
+Older versions are in the [Changelog](CHANGELOG.md).
 
-These links always point to the files of the newest release, so scripts and download managers can use them as they are:
-
-- APK: https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk
-
-Since 0.3.2 the APK is the only file: the game content is inside it, and there is no OBB to copy. (Versions 0.3.1 and
-older need the `.obb` that is attached to their own releases, in `Android/obb/com.adofaiport.personal/`.)
-
-## Requirements
-
-- Android 8.0 or newer (API 26+), 64-bit ARM (arm64-v8a)
-- Vulkan or OpenGL ES 3
-- About 650 MB of free storage for the app (about 1.3 GB free while installing), plus your levels
-- Internet only for the level browser and the online rooms
-
-## Known issues
+## ⚠️ Known issues
 
 - The four `Framebuffer` blend-mode shaders are approximations, so a few decorations can look different
 - The Neo Cosmos DLC is not part of the port; custom levels that use its features play with those effects disabled and show a notice
 - Controllers and very heavy levels are not well tested yet
 - Tested on one device so far (POCO F7); reports from other devices are welcome
 
-## Reporting a problem
+## 🐛 Reporting a problem
 
-Open an [issue](../../issues/new/choose) with your device, Android version, port version and, if it is a level,
-its name or link.
+Open an [issue](../../issues/new/choose) with your device, Android version, port version and, if it is a level, its name or link.
+
 ---
 
-## Português
+<div align="center">
 
-Port não oficial, feito por fãs, de **A Dance of Fire and Ice** (7th Beat Games) para Android, com fases
-personalizadas e salas online no celular.
+## 🇧🇷 Português
 
-> Sem vínculo com a 7th Beat Games nem endosso dela. "A Dance of Fire and Ice" pertence à 7th Beat Games.
+[🇬🇧 English](#-adolfheim)
 
-Apoie os desenvolvedores: compre o jogo na [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds)
-ou na [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+</div>
 
-### O que o port acrescenta
+> Port não oficial, feito por fãs. Sem vínculo com a 7th Beat Games nem endosso dela. *A Dance of Fire and Ice* pertence à 7th Beat Games.
+> 💙 **Apoie os desenvolvedores:** compre o jogo na [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) ou na [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
 
-- **Fases personalizadas no celular:** pasta local de fases, importação pelo seletor de arquivos do Android
-  (`.zip` / `.adofai`) e navegador do ADOFAI.gg e do TUF, que baixa e instala no aparelho
-- **Toque:** tocar para jogar, arrastar para rolar a lista, toque curto para entrar na fase, botão de pausa na tela
-- **Salas online** (até 8 jogadores, públicas ou privadas): fantasmas, espectador, chat, modificadores do anfitrião
-  (Imortal, Velocidade 0,5x–2x) e fila de fases
-- **Portal Online** no menu principal
-- Telas em português, inglês e coreano
-- Seletor de fases maior, próprio para toque.
+### ✨ Novidades da 0.4.0
 
-### Versões
+A maior atualização até agora: o launcher ganhou **Oficina** e **Mods**, e a **Comunidade** está aberta para todos.
+
+| | Recurso | O que faz |
+|---|---|---|
+| 🛠️ | **Oficina** | Veja fases do **ADOFAI.gg** e do **TUF** por fonte e categoria, pesquise, baixe e instale com um toque. Importe também suas fases em `.zip`. |
+| 🧩 | **Mods** | Ligue o **Visual limpo** (oculta nomes, julgamentos e órbita) e o **Contador**, ou instale mods de script em **Lua**. |
+| 🛒 | **Loja pública de mods** | Instale e atualize mods da comunidade dentro da aba Mods. |
+| 🌐 | **Comunidade** | Aberta para ler: salas de jogo, fóruns e bate-papo. |
+| 📦 | **Fases com dados em falta** | Fases sem artista, autor, música ou imagem do portal agora instalam e rodam. |
+| 🐞 | **Correção** | O título do jogo no menu inicial volta a aparecer certo. |
+
+Notas completas: [**release 0.4.0**](releases/notes-0.4.0.md) · [Changelog](CHANGELOG.md)
+
+### 🎮 O que o port oferece
+
+- 📱 **Toque:** tocar para jogar, arrastar para rolar, toque curto para entrar na fase, botão de pausa na tela
+- 🗂️ **Fases personalizadas:** pasta local, importação pelo seletor de arquivos (`.zip` / `.adofai`) e a **Oficina**
+- 🌍 **Salas online** (até 8 jogadores, públicas ou privadas): fantasmas, espectador, chat, modificadores do anfitrião (Imortal, Velocidade 0,5x–2x) e fila de fases
+- 🚪 **Portal Online** no menu principal
+- 🧩 **Mods** com API de scripts em Lua
+- 🌐 Telas em **português, inglês e coreano**
+
+### ⬇️ Baixar
+
+<div align="center">
+
+#### [**📲 Baixar Adolfheim.apk (mais recente)**](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
+
+</div>
+
+O link sempre aponta para a release mais nova, então scripts e gerenciadores de download podem usá-lo direto.
+
+1. 📲 **Instale o APK e abra** (atualizando? instale por cima do antigo, os dados são mantidos)
+2. 🎮 **Abra o jogo e divirta-se** — não precisa de `.obb`
+
+> Desde a 0.3.2 o APK é o único arquivo. As versões 0.3.1 e anteriores precisam do `.obb` anexado à própria release, em `Android/obb/com.adofaiport.personal/`.
+
+### 📋 Requisitos
+
+| | |
+|---|---|
+| 🤖 **Android** | 8.0 ou mais novo (API 26+) |
+| 🧠 **CPU** | ARM de 64 bits (arm64-v8a) |
+| 🎨 **Gráficos** | Vulkan ou OpenGL ES 3 |
+| 💾 **Armazenamento** | Cerca de 650 MB para o app (cerca de 1,3 GB livres durante a instalação), mais as suas fases |
+| 🌐 **Internet** | Só para a Oficina, a loja de mods, a Comunidade e as salas online |
+
+### 🧩 Crie o seu mod
+
+Um mod é um `.zip` pequeno com `mod.json`, `main.lua` e um `icon.png` opcional. Leia o guia: [**docs/MODS.md**](docs/MODS.md) · exemplo: [`docs/examples/contador.zip`](docs/examples/contador.zip).
+
+### 🕑 Versões
 
 | Versão | Data | Destaques |
 |---|---|---|
-| [0.3.4](releases/notes-0.3.4.md) | 27/11/2026 | App 188 MB menor, tela online redesenhada, avisos de novidades e de versão, correção dos fundos pretos (efeitos de mistura), ocultar nomes das fases e julgamentos |
+| 🆕 [**0.4.0**](releases/notes-0.4.0.md) | 12/2026 | **Oficina** (ADOFAI.gg + TUF + `.zip`), **Mods** e loja pública, Comunidade aberta, fases com dados em falta instalam |
+| [0.3.4](releases/notes-0.3.4.md) | 27/11/2026 | App 188 MB menor, tela online redesenhada, avisos de novidades e de versão, correção dos fundos pretos, ocultar nomes das fases e julgamentos |
 | [0.3.0](releases/notes-0.3.0.md) | 10/11/2026 | Fila de fases, seletor de fases com arte, tela de opções, correção dos textos piscando |
 
-### Baixar (sempre a versão mais recente)
+As versões anteriores estão no [Changelog](CHANGELOG.md).
 
-Estes links sempre apontam para os arquivos da release mais nova, então scripts e gerenciadores de download podem usá-los direto:
-
-- APK: https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk
-
-Desde a 0.3.2 o APK é o único arquivo: o conteúdo do jogo está dentro dele e não há OBB para copiar. (As versões 0.3.1 e anteriores
-precisam do `.obb` anexado à própria release, em `Android/obb/com.adofaiport.personal/`.)
-
-### Requisitos
-
-- Android 8.0 ou mais novo (API 26+), ARM de 64 bits (arm64-v8a)
-- Vulkan ou OpenGL ES 3
-- Cerca de 650 MB livres para o app (cerca de 1,3 GB livres durante a instalação), mais as suas fases
-- Internet só para o navegador de fases e as salas online
-
-### Problemas conhecidos
+### ⚠️ Problemas conhecidos
 
 - Os quatro shaders `Framebuffer` dos modos de mistura são aproximações; algumas decorações podem ficar diferentes
 - A DLC Neo Cosmos não faz parte do port; fases custom que usam seus recursos rodam com esses efeitos desativados e mostram um aviso
 - Controles e fases muito pesadas ainda foram pouco testados
 - Testado em um aparelho até agora (POCO F7); relatos de outros aparelhos são bem-vindos
 
-### Relatar um problema
+### 🐛 Relatar um problema
 
-Abra uma [issue](../../issues/new/choose) com o aparelho, a versão do Android, a versão do port e, se for uma fase,
-o nome ou o link dela.
+Abra uma [issue](../../issues/new/choose) com o aparelho, a versão do Android, a versão do port e, se for uma fase, o nome ou o link dela.

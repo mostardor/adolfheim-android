@@ -22,6 +22,21 @@ Level folder on the device: `Android/data/com.adofaiport.personal/files/Worlds`.
 
 ## Builds
 
+### 0.4.0 — 2026-12-06
+
+| File | Size | SHA-256 |
+|---|---|---|
+| APK | 457,473,401 bytes (436.3 MiB) | `f924e13f6ce4dde6758e2f7e5f23a8d100f3bd9ad4c765f955360ca0e23d1409` |
+
+- Single APK, no OBB; Neo Cosmos DLC bundles not included
+- New launcher tabs (Workshop, Mods) and a Lua script mod engine (MoonSharp, sandboxed)
+- Version name 0.4.0, version code 1; package `com.adofaiport.personal`
+- Original-game check: off
+- Build time: about 8 minutes (Unity 6000.3.27f2, IL2CPP). Result: succeeded. Unity's summary counts 19 logged
+  errors; none are compile errors.
+- Tested on: POCO F7 — the final APK was installed and the launcher flows were used on the device (Workshop download and
+  install, import of a level without metadata, Mods tab)
+
 ### 0.3.4 — 2026-11-27
 
 | File | Size | SHA-256 |

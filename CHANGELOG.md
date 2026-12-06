@@ -2,6 +2,25 @@
 
 Versions of the Android port. Dates are YYYY-MM-DD.
 
+## 0.4.0 — 2026-12-06
+
+The biggest update so far: a Workshop to download levels, Mods with a public store, and an open Community. Install the new APK over the old one.
+
+### Added
+- **Workshop** tab in the launcher (replaces *Settings*): levels from **ADOFAI.gg** and **TUF** by source and category, search, download and install in the game
+- **Import `.zip` levels** from the Workshop, even when they lack artist, author, song or portal image
+- **Mods** tab: **Clean View**, **Counter** and script mods in **Lua** ([guide](docs/MODS.md)), plus a **public mod store** to install and update community mods
+- **Community** open to read: game rooms, forums and chat
+
+### Changed
+- Hide name, judgments and orbit now live in the **Clean View** mod
+
+### Fixed
+- Levels with **missing info** (artist, author, image) now install and play
+- The **game title** on the main menu
+- Workshop: **Show more** no longer sends the launcher back to the start; stray *null* text removed
+
+
 ## 0.3.4 — 2026-11-27
 
 A smaller app, a new look for the online screen, and a fix for levels that lost their visual effects. Install the new APK over the old one.
