@@ -6,8 +6,8 @@
 
 **Custom levels · Workshop · Mods · Online rooms — all on your phone**
 
-[![Download](https://img.shields.io/badge/⬇_DOWNLOAD-APK_0.4.0-ff5a36?style=for-the-badge)](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
-[![Version](https://img.shields.io/badge/version-0.4.0-3b82f6?style=for-the-badge)](releases/notes-0.4.0.md)
+[![Download](https://img.shields.io/badge/⬇_DOWNLOAD-APK_0.4.1-ff5a36?style=for-the-badge)](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
+[![Version](https://img.shields.io/badge/version-0.4.1-3b82f6?style=for-the-badge)](releases/notes-0.4.1.md)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#-requirements)
 [![ARM64](https://img.shields.io/badge/arm64--v8a-only-a855f7?style=for-the-badge)](#-requirements)
 
