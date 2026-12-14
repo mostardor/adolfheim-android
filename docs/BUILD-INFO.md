@@ -22,6 +22,20 @@ Level folder on the device: `Android/data/com.adofaiport.personal/files/Worlds`.
 
 ## Builds
 
+### 0.4.1 — 2026-12-11
+
+| File | Size | SHA-256 |
+|---|---|---|
+| APK | 457,483,257 bytes (436.3 MiB) | `42462ac8e30db4fcdedb69aae2f58701b2fe70ed854a6a42269506a2bee22f70` |
+
+- Single APK, no OBB; Neo Cosmos DLC bundles not included
+- Launcher: background notification service (answers and new versions), new Community screens
+- Version name 0.4.1, version code 1; package `com.adofaiport.personal`
+- Original-game check: off
+- Build time: about 10 minutes (Unity 6000.3.27f2, IL2CPP). Result: succeeded. Unity's summary counts 19 logged
+  errors; none are compile errors.
+- Tested on: POCO F7 — installed over 0.4.0; the new screens and notifications were not exercised before publishing
+
 ### 0.4.0 — 2026-12-06
 
 | File | Size | SHA-256 |

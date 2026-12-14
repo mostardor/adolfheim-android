@@ -2,6 +2,20 @@
 
 Versions of the Android port. Dates are YYYY-MM-DD.
 
+## 0.4.1 — 2026-12-11
+
+Community upgrades, answer notifications and an update notice in the launcher. Install the new APK over the old one.
+
+### Added
+- **Notification** when someone answers your question or topic; tapping it opens the post
+- **User photos** next to chat messages, posts and answers (signed-in accounts)
+- **New version notice** on the launcher home screen and as a notification
+
+### Changed
+- **Community** tabs with their own colors and look; developer answers stand out in questions
+- Community error messages are now translated (English and Korean)
+- This APK was built **without** the original-game check
+
 ## 0.4.0 — 2026-12-06
 
 The biggest update so far: a Workshop to download levels, Mods with a public store, and an open Community. Install the new APK over the old one.

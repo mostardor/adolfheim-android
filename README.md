@@ -22,6 +22,19 @@
 
 ---
 
+## 🔔 What's new in 0.4.1
+
+| | Feature | What it does |
+|---|---|---|
+| 🔔 | **Answer notifications** | Get notified when someone answers your question or topic. |
+| 🖼️ | **User photos** | Photos next to chat messages, posts and answers. |
+| 🎨 | **New Community look** | Each tab has its own color; developer answers stand out. |
+| ⬇️ | **Update notice** | The launcher tells you when a new version is out. |
+
+Full notes: [**release 0.4.1**](releases/notes-0.4.1.md)
+
+---
+
 ## ✨ What's new in 0.4.0
 
 The biggest update so far: the launcher now has a **Workshop** and **Mods**, and the **Community** is open to everyone.
@@ -103,7 +116,8 @@ end
 
 | Version | Date | Highlights |
 |---|---|---|
-| 🆕 [**0.4.0**](releases/notes-0.4.0.md) | 2026-12 | **Workshop** (ADOFAI.gg + TUF + `.zip`), **Mods** and public mod store, open Community, levels with missing info install |
+| 🆕 [**0.4.1**](releases/notes-0.4.1.md) | 2026-12-11 | Answer notifications, user photos, new Community look, new-version notice |
+| [**0.4.0**](releases/notes-0.4.0.md) | 2026-12 | **Workshop** (ADOFAI.gg + TUF + `.zip`), **Mods** and public mod store, open Community, levels with missing info install |
 | [0.3.4](releases/notes-0.3.4.md) | 2026-11-27 | 188 MB smaller, redesigned online screen, what's-new and update notices, blend-effect fix, hide level names and hit judgments |
 | [0.3.3](releases/notes-0.3.3.md) | 2026-11-21 | Online rooms updated to mod 0.2.10: up to 8 players, ghost options, level leader and suggestions, play again |
 | [0.3.2](releases/notes-0.3.2.md) | 2026-11-11 | Single APK (no OBB), Neo Cosmos DLC content removed, notice for levels that use DLC features |
@@ -135,6 +149,17 @@ Open an [issue](../../issues/new/choose) with your device, Android version, port
 
 > Port não oficial, feito por fãs. Sem vínculo com a 7th Beat Games nem endosso dela. *A Dance of Fire and Ice* pertence à 7th Beat Games.
 > 💙 **Apoie os desenvolvedores:** compre o jogo na [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) ou na [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+
+### 🔔 Novidades da 0.4.1
+
+| | Recurso | O que faz |
+|---|---|---|
+| 🔔 | **Notificação de resposta** | Aviso quando alguém responde à sua pergunta ou tópico. |
+| 🖼️ | **Fotos dos usuários** | Foto ao lado das mensagens, posts e respostas. |
+| 🎨 | **Comunidade renovada** | Cada aba tem a sua cor; respostas do desenvolvedor em destaque. |
+| ⬇️ | **Aviso de versão** | O launcher avisa quando sai uma versão nova. |
+
+Notas completas: [**release 0.4.1**](releases/notes-0.4.1.md)
 
 ### ✨ Novidades da 0.4.0
 
@@ -193,7 +218,8 @@ Um mod é um `.zip` pequeno com `mod.json`, `main.lua` e um `icon.png` opcional.
 
 | Versão | Data | Destaques |
 |---|---|---|
-| 🆕 [**0.4.0**](releases/notes-0.4.0.md) | 12/2026 | **Oficina** (ADOFAI.gg + TUF + `.zip`), **Mods** e loja pública, Comunidade aberta, fases com dados em falta instalam |
+| 🆕 [**0.4.1**](releases/notes-0.4.1.md) | 11/12/2026 | Notificação de resposta, fotos dos usuários, Comunidade renovada, aviso de versão |
+| [**0.4.0**](releases/notes-0.4.0.md) | 12/2026 | **Oficina** (ADOFAI.gg + TUF + `.zip`), **Mods** e loja pública, Comunidade aberta, fases com dados em falta instalam |
 | [0.3.4](releases/notes-0.3.4.md) | 27/11/2026 | App 188 MB menor, tela online redesenhada, avisos de novidades e de versão, correção dos fundos pretos, ocultar nomes das fases e julgamentos |
 | [0.3.0](releases/notes-0.3.0.md) | 10/11/2026 | Fila de fases, seletor de fases com arte, tela de opções, correção dos textos piscando |
 
