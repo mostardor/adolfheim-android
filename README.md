@@ -6,8 +6,8 @@
 
 **Custom levels · Workshop · Mods · Online rooms — all on your phone**
 
-[![Download](https://img.shields.io/badge/⬇_DOWNLOAD-APK_0.4.1-ff5a36?style=for-the-badge)](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
-[![Version](https://img.shields.io/badge/version-0.4.1-3b82f6?style=for-the-badge)](releases/notes-0.4.1.md)
+[![Download](https://img.shields.io/badge/⬇_DOWNLOAD-APK_0.4.2-ff5a36?style=for-the-badge)](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
+[![Version](https://img.shields.io/badge/version-0.4.2-3b82f6?style=for-the-badge)](releases/notes-0.4.2.md)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#-requirements)
 [![ARM64](https://img.shields.io/badge/arm64--v8a-only-a855f7?style=for-the-badge)](#-requirements)
 
@@ -19,6 +19,31 @@
 
 > Unofficial, fan-made port. Not affiliated with, or endorsed by, 7th Beat Games. *A Dance of Fire and Ice* belongs to 7th Beat Games.
 > 💙 **Support the developers:** buy the game on [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) or [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+
+---
+
+## 🎨 What's new in 0.4.2
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="docs/img/inicio-042.png" alt="New home screen"><br><b>🏠 Home</b></td>
+<td align="center" width="25%"><img src="docs/img/oficina-042.png" alt="New Workshop"><br><b>🛠️ Workshop</b></td>
+<td align="center" width="25%"><img src="docs/img/mods-042.png" alt="New Mods tab"><br><b>🧩 Mods</b></td>
+<td align="center" width="25%"><img src="docs/img/versoes-042.png" alt="New Versions tab"><br><b>⬇️ Versions</b></td>
+</tr>
+</table>
+
+| | Feature | What it does |
+|---|---|---|
+| 🎨 | **New launcher look** | A color for each tab, a bottom bar and redone screens. |
+| ⬇️ | **Update from the launcher** | Starting with the next version, downloads only what changed when possible. |
+| 💾 | **Backup** | Saves progress, settings, mods and, if you want, levels to a `.zip`. |
+| 🛠️ | **Steam Workshop** (experimental) | Browse without an account; download with a Steam account that owns the game. |
+| 🌌 | **Neo Cosmos DLC** (experimental) | For those who bought it on Steam; downloaded from Steam with your account. Not included in the APK. |
+| 📊 | **Statistics** and **100% game** mods | Live accuracy and combo; every world and secret level open without touching your save. |
+| 🔔 | **Fix** | Notifications for replies and new versions, with a test button. |
+
+Full notes: [**release 0.4.2**](releases/notes-0.4.2.md)
 
 ---
 
@@ -116,7 +141,8 @@ end
 
 | Version | Date | Highlights |
 |---|---|---|
-| 🆕 [**0.4.1**](releases/notes-0.4.1.md) | 2026-12-11 | Answer notifications, user photos, new Community look, new-version notice |
+| 🆕 [**0.4.2**](releases/notes-0.4.2.md) | 2026-12-27 | New launcher look, update from the launcher, backup, Steam Workshop and Neo Cosmos DLC (experimental), new mods |
+| [**0.4.1**](releases/notes-0.4.1.md) | 2026-12-11 | Answer notifications, user photos, new Community look, new-version notice |
 | [**0.4.0**](releases/notes-0.4.0.md) | 2026-12 | **Workshop** (ADOFAI.gg + TUF + `.zip`), **Mods** and public mod store, open Community, levels with missing info install |
 | [0.3.4](releases/notes-0.3.4.md) | 2026-11-27 | 188 MB smaller, redesigned online screen, what's-new and update notices, blend-effect fix, hide level names and hit judgments |
 | [0.3.3](releases/notes-0.3.3.md) | 2026-11-21 | Online rooms updated to mod 0.2.10: up to 8 players, ghost options, level leader and suggestions, play again |
@@ -129,7 +155,8 @@ Older versions are in the [Changelog](CHANGELOG.md).
 ## ⚠️ Known issues
 
 - The four `Framebuffer` blend-mode shaders are approximations, so a few decorations can look different
-- The Neo Cosmos DLC is not part of the port; custom levels that use its features play with those effects disabled and show a notice
+- The Neo Cosmos DLC is not included. Support is experimental and needs the DLC bought on Steam; without it, custom levels that use its features play with those effects disabled and show a notice
+- Steam Workshop support is experimental
 - Controllers and very heavy levels are not well tested yet
 - Tested on one device so far (POCO F7); reports from other devices are welcome
 
@@ -149,6 +176,20 @@ Open an [issue](../../issues/new/choose) with your device, Android version, port
 
 > Port não oficial, feito por fãs. Sem vínculo com a 7th Beat Games nem endosso dela. *A Dance of Fire and Ice* pertence à 7th Beat Games.
 > 💙 **Apoie os desenvolvedores:** compre o jogo na [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) ou na [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+
+### 🎨 Novidades da 0.4.2
+
+| | Recurso | O que faz |
+|---|---|---|
+| 🎨 | **Launcher de cara nova** | Uma cor por aba, barra inferior e telas refeitas. |
+| ⬇️ | **Atualizar pelo launcher** | A partir da próxima versão, baixa só o que mudou quando possível. |
+| 💾 | **Cópia de segurança** | Guarda progresso, ajustes, mods e, se quiser, as fases em um `.zip`. |
+| 🛠️ | **Oficina Steam** (experimental) | Veja a lista sem conta; baixe com uma conta Steam que tenha o jogo. |
+| 🌌 | **DLC Neo Cosmos** (experimental) | Para quem a comprou na Steam; baixada da Steam com a sua conta. Não vem no APK. |
+| 📊 | Mods **Estatísticas** e **Jogo 100%** | Precisão e combo ao vivo; todos os mundos e fases secretas abertos sem mexer no save. |
+| 🔔 | **Correção** | Notificações de respostas e de versões novas, com botão de teste. |
+
+Notas completas: [**release 0.4.2**](releases/notes-0.4.2.md)
 
 ### 🔔 Novidades da 0.4.1
 
@@ -218,7 +259,8 @@ Um mod é um `.zip` pequeno com `mod.json`, `main.lua` e um `icon.png` opcional.
 
 | Versão | Data | Destaques |
 |---|---|---|
-| 🆕 [**0.4.1**](releases/notes-0.4.1.md) | 11/12/2026 | Notificação de resposta, fotos dos usuários, Comunidade renovada, aviso de versão |
+| 🆕 [**0.4.2**](releases/notes-0.4.2.md) | 27/12/2026 | Launcher de cara nova, atualização pelo launcher, cópia de segurança, Oficina Steam e DLC Neo Cosmos (experimentais), mods novos |
+| [**0.4.1**](releases/notes-0.4.1.md) | 11/12/2026 | Notificação de resposta, fotos dos usuários, Comunidade renovada, aviso de versão |
 | [**0.4.0**](releases/notes-0.4.0.md) | 12/2026 | **Oficina** (ADOFAI.gg + TUF + `.zip`), **Mods** e loja pública, Comunidade aberta, fases com dados em falta instalam |
 | [0.3.4](releases/notes-0.3.4.md) | 27/11/2026 | App 188 MB menor, tela online redesenhada, avisos de novidades e de versão, correção dos fundos pretos, ocultar nomes das fases e julgamentos |
 | [0.3.0](releases/notes-0.3.0.md) | 10/11/2026 | Fila de fases, seletor de fases com arte, tela de opções, correção dos textos piscando |
@@ -228,7 +270,8 @@ As versões anteriores estão no [Changelog](CHANGELOG.md).
 ### ⚠️ Problemas conhecidos
 
 - Os quatro shaders `Framebuffer` dos modos de mistura são aproximações; algumas decorações podem ficar diferentes
-- A DLC Neo Cosmos não faz parte do port; fases custom que usam seus recursos rodam com esses efeitos desativados e mostram um aviso
+- A DLC Neo Cosmos não vem no app. O suporte é experimental e exige a DLC comprada na Steam; sem ela, fases custom que usam seus recursos rodam com esses efeitos desativados e mostram um aviso
+- O suporte à Oficina Steam é experimental
 - Controles e fases muito pesadas ainda foram pouco testados
 - Testado em um aparelho até agora (POCO F7); relatos de outros aparelhos são bem-vindos
 

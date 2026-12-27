@@ -2,6 +2,24 @@
 
 Versions of the Android port. Dates are YYYY-MM-DD.
 
+## 0.4.2 — 2026-12-27
+
+A new launcher look, updates from inside the launcher, backup, and experimental Steam support. Install the new APK over the old one.
+
+### Added
+- **Update from the launcher**, starting with the next version: downloads only what changed when possible and checks the file before installing
+- **Backup** of progress, settings, mods and, optionally, levels (accounts are never included)
+- **Steam Workshop** (experimental): browse without an account, download with a Steam account that owns the game
+- **Neo Cosmos DLC** (experimental) for those who bought it on Steam: downloaded from Steam with the player's account; not included in the APK
+- **Statistics** and **100% game** mods
+- For mod makers: options, images, shapes, saved data and new events ([guide](docs/MODS.md))
+
+### Changed
+- **New launcher look:** a color for each tab, a bottom bar (side bar in landscape) and redone screens
+
+### Fixed
+- **Notifications** for replies and new versions, with a test button in Settings
+
 ## 0.4.1 — 2026-12-11
 
 Community upgrades, answer notifications and an update notice in the launcher. Install the new APK over the old one.

@@ -22,6 +22,20 @@ Level folder on the device: `Android/data/com.adofaiport.personal/files/Worlds`.
 
 ## Builds
 
+### 0.4.2 — 2026-12-27
+
+| File | Size | SHA-256 |
+|---|---|---|
+| APK | 468,686,860 bytes (447.0 MiB) | `504afb810c81e8103c12518f73257538e760909825bcbf882a676b4e5580b3cd` |
+
+- Single APK, no OBB; Neo Cosmos DLC bundles not included
+- Launcher: new look, partial updates, backup, Steam Workshop and Neo Cosmos download (experimental, JavaSteam 1.8.0, MIT)
+- Version name 0.4.2, version code 1; package `com.adofaiport.personal`
+- Original-game check: off
+- Build result: succeeded (Unity 6000.3.27f2, IL2CPP)
+- Tested on: POCO F7 — installed over the previous build; launcher tabs (portrait and landscape) and the game menu opened. The
+  Neo Cosmos download and portal worked in the previous 0.4.2 build; its levels were not played to the end before publishing
+
 ### 0.4.1 — 2026-12-11
 
 | File | Size | SHA-256 |
