@@ -6,8 +6,8 @@
 
 **Custom levels · Workshop · Mods · Online rooms — all on your phone**
 
-[![Download](https://img.shields.io/badge/⬇_DOWNLOAD-APK_0.4.2-ff5a36?style=for-the-badge)](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
-[![Version](https://img.shields.io/badge/version-0.4.2-3b82f6?style=for-the-badge)](releases/notes-0.4.2.md)
+[![Download](https://img.shields.io/badge/⬇_DOWNLOAD-APK_0.4.3-ff5a36?style=for-the-badge)](https://github.com/mostardor/adolfheim-android/releases/latest/download/Adolfheim.apk)
+[![Version](https://img.shields.io/badge/version-0.4.3-3b82f6?style=for-the-badge)](releases/notes-0.4.3.md)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#-requirements)
 [![ARM64](https://img.shields.io/badge/arm64--v8a-only-a855f7?style=for-the-badge)](#-requirements)
 
@@ -18,7 +18,35 @@
 </div>
 
 > Unofficial, fan-made port. Not affiliated with, or endorsed by, 7th Beat Games. *A Dance of Fire and Ice* belongs to 7th Beat Games.
-> 💙 **Support the developers:** buy the game on [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) or [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+> 💙 **Support the developers:** buy the game on [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) or [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/) (**25% off on Steam until January 4**).
+
+---
+
+## 🛠️ What's new in 0.4.3
+
+<div align="center">
+<img src="docs/img/temas-043.png" alt="The five launcher themes: Original, Pixel, Neon, Notebook and Space"><br><b>🎨 Launcher themes</b>
+</div>
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/img/detalhes-043.png" alt="Level details"><br><b>🔎 Level details</b></td>
+<td align="center" width="33%"><img src="docs/img/ajustes-043.png" alt="Theme picker"><br><b>🎨 Theme picker</b></td>
+<td align="center" width="33%"><img src="docs/img/ranking-043.png" alt="Ranking with example players"><br><b>🏆 Ranking</b> (example players)</td>
+</tr>
+</table>
+
+| | Feature | What it does |
+|---|---|---|
+| 🛠️ | **Install from the launcher** | Queue several levels without opening the game. |
+| 🔎 | **Level details** | Video, stats, tags, description and credits of each level. |
+| 🗂️ | **Installed levels** | See and delete the levels on your phone. |
+| 🎨 | **Themes** | Pixel, Neon, Notebook and Space, eight palettes, light, dark and black. |
+| ⏱️ | **Play time** | On the port and, if connected, on Steam, counted separately. |
+| 🏆 | **Ranking** | Opt-in, in the Community. |
+| 📣 | **Announcements** | News from the developer on the home screen. |
+
+Full notes: [**release 0.4.3**](releases/notes-0.4.3.md)
 
 ---
 
@@ -141,7 +169,8 @@ end
 
 | Version | Date | Highlights |
 |---|---|---|
-| 🆕 [**0.4.2**](releases/notes-0.4.2.md) | 2026-12-27 | New launcher look, update from the launcher, backup, Steam Workshop and Neo Cosmos DLC (experimental), new mods |
+| 🆕 [**0.4.3**](releases/notes-0.4.3.md) | 2026-12-30 | Install levels from the launcher, level details, installed levels, themes, play time and ranking, announcements |
+| [**0.4.2**](releases/notes-0.4.2.md) | 2026-12-27 | New launcher look, update from the launcher, backup, Steam Workshop and Neo Cosmos DLC (experimental), new mods |
 | [**0.4.1**](releases/notes-0.4.1.md) | 2026-12-11 | Answer notifications, user photos, new Community look, new-version notice |
 | [**0.4.0**](releases/notes-0.4.0.md) | 2026-12 | **Workshop** (ADOFAI.gg + TUF + `.zip`), **Mods** and public mod store, open Community, levels with missing info install |
 | [0.3.4](releases/notes-0.3.4.md) | 2026-11-27 | 188 MB smaller, redesigned online screen, what's-new and update notices, blend-effect fix, hide level names and hit judgments |
@@ -175,7 +204,21 @@ Open an [issue](../../issues/new/choose) with your device, Android version, port
 </div>
 
 > Port não oficial, feito por fãs. Sem vínculo com a 7th Beat Games nem endosso dela. *A Dance of Fire and Ice* pertence à 7th Beat Games.
-> 💙 **Apoie os desenvolvedores:** compre o jogo na [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) ou na [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/).
+> 💙 **Apoie os desenvolvedores:** compre o jogo na [Google Play](https://play.google.com/store/apps/details?id=com.fizzd.connectedworlds) ou na [Steam](https://store.steampowered.com/app/977950/A_Dance_of_Fire_and_Ice/) (**25% de desconto na Steam até 4 de janeiro**).
+
+### 🛠️ Novidades da 0.4.3
+
+| | Recurso | O que faz |
+|---|---|---|
+| 🛠️ | **Instalar pelo launcher** | Ponha várias fases na fila sem abrir o jogo. |
+| 🔎 | **Detalhes da fase** | Vídeo, números, etiquetas, descrição e créditos de cada fase. |
+| 🗂️ | **Fases instaladas** | Veja e apague as fases do celular. |
+| 🎨 | **Temas** | Pixel, Neon, Caderno e Espaço, oito paletas, claro, escuro e preto. |
+| ⏱️ | **Tempo de jogo** | No port e, se conectada, na Steam, em contagens separadas. |
+| 🏆 | **Ranking** | Na Comunidade, só para quem quiser participar. |
+| 📣 | **Avisos** | Notícias do desenvolvedor no início do launcher. |
+
+Notas completas: [**release 0.4.3**](releases/notes-0.4.3.md)
 
 ### 🎨 Novidades da 0.4.2
 
@@ -259,7 +302,8 @@ Um mod é um `.zip` pequeno com `mod.json`, `main.lua` e um `icon.png` opcional.
 
 | Versão | Data | Destaques |
 |---|---|---|
-| 🆕 [**0.4.2**](releases/notes-0.4.2.md) | 27/12/2026 | Launcher de cara nova, atualização pelo launcher, cópia de segurança, Oficina Steam e DLC Neo Cosmos (experimentais), mods novos |
+| 🆕 [**0.4.3**](releases/notes-0.4.3.md) | 30/12/2026 | Instalar fases pelo launcher, detalhes da fase, fases instaladas, temas, tempo de jogo e ranking, avisos |
+| [**0.4.2**](releases/notes-0.4.2.md) | 27/12/2026 | Launcher de cara nova, atualização pelo launcher, cópia de segurança, Oficina Steam e DLC Neo Cosmos (experimentais), mods novos |
 | [**0.4.1**](releases/notes-0.4.1.md) | 11/12/2026 | Notificação de resposta, fotos dos usuários, Comunidade renovada, aviso de versão |
 | [**0.4.0**](releases/notes-0.4.0.md) | 12/2026 | **Oficina** (ADOFAI.gg + TUF + `.zip`), **Mods** e loja pública, Comunidade aberta, fases com dados em falta instalam |
 | [0.3.4](releases/notes-0.3.4.md) | 27/11/2026 | App 188 MB menor, tela online redesenhada, avisos de novidades e de versão, correção dos fundos pretos, ocultar nomes das fases e julgamentos |

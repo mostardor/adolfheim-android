@@ -22,6 +22,21 @@ Level folder on the device: `Android/data/com.adofaiport.personal/files/Worlds`.
 
 ## Builds
 
+### 0.4.3 — 2026-12-30
+
+| File | Size | SHA-256 |
+|---|---|---|
+| APK | 468,743,904 bytes (447.0 MiB) | `30cfaecd554016480172628a67f7e361c7de8617a37139abe74cc45e53b43ffd` |
+
+- Single APK, no OBB; Neo Cosmos DLC bundles not included
+- Launcher: themes, install queue, level details, installed levels, play time and ranking, announcements
+- Partial update from 0.4.2: 46,405,389 bytes, in the `updates` pre-release
+- Version name 0.4.3, version code 1; package `com.adofaiport.personal`
+- Original-game check: off
+- Build result: succeeded (Unity 6000.3.27f2, IL2CPP)
+- Tested on: POCO F7 — installed over 0.4.2; Workshop download, install and delete, level details, announcement, Steam hours
+  and theme switching were used on the device, and the game menu opened
+
 ### 0.4.2 — 2026-12-27
 
 | File | Size | SHA-256 |

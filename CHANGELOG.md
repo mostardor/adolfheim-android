@@ -2,6 +2,18 @@
 
 Versions of the Android port. Dates are YYYY-MM-DD.
 
+## 0.4.3 — 2026-12-30
+
+Install levels from the launcher, themes, play time and developer announcements. From 0.4.2, update in the launcher's Versions tab; from older versions, install the new APK over the old one.
+
+### Added
+- **Workshop:** downloads and installs from the launcher with a queue, without opening the game
+- **Level details:** video, stats, tags, description and credits
+- **Installed levels** tab, with a button to delete
+- **Launcher themes:** Pixel, Neon, Notebook and Space, eight color palettes, light, dark and black
+- **Play time** on the port and, if connected, on Steam (counted separately), and an opt-in **ranking** in the Community
+- **Developer announcements** with photos, videos and links
+
 ## 0.4.2 — 2026-12-27
 
 A new launcher look, updates from inside the launcher, backup, and experimental Steam support. Install the new APK over the old one.
